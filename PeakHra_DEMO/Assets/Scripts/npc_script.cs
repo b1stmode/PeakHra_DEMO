@@ -15,7 +15,6 @@ public class npc_script : MonoBehaviour
     //takze tady mam headery a serializefieldy a tak
     //tady si deklaruju vsechny promenne co budu potrebovat
     [Header("Interaction")]
-    [SerializeField] private KeyCode interactKey = KeyCode.E;
     [SerializeField] private string playerTag = "Player";
 
     [Header("Dialogue UI")]
